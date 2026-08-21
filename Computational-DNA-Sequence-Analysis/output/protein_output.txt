@@ -1,0 +1,150 @@
+Protein Sequence: MKFNKLSRSVEQGHR
+Protein Length: 15
+
+Protein Sequence: MHPKELSSCSKV
+Protein Length: 12
+
+Protein Sequence: MLITRLVRTNNHNGVLRTM
+Protein Length: 19
+
+Protein Sequence: MPNSLGVSFSCCTLRLSEAK
+Protein Length: 20
+
+Protein Sequence: MHAGGAFLQVAL
+Protein Length: 12
+
+Protein Sequence: MHTRPPCCSGISYRHPPGLCHAL
+Protein Length: 23
+
+Protein Sequence: MLASARQVNYFIGMKPIEARPRSAR
+Protein Length: 25
+
+Protein Sequence: MRV
+Protein Length: 3
+
+Protein Sequence: MACHCNGTRQRNRSVHADAAQGHHAMCQLTYIGP
+Protein Length: 34
+
+Protein Sequence: M
+Protein Length: 1
+
+Protein Sequence: MTCCKQ
+Protein Length: 6
+
+Protein Sequence: M
+Protein Length: 1
+
+Protein Sequence: MDAGILGVRWGFIIPWELSPRSSDQCWEPSD
+Protein Length: 31
+
+Protein Sequence: MPDSRHPRCNGYVYPGHRRAKEPLLQISWAE
+Protein Length: 31
+
+Protein Sequence: MVMASVRGCF
+Protein Length: 10
+
+Protein Sequence: MSTRQ
+Protein Length: 5
+
+Protein Sequence: MEGPRSERIIWHRHAVIQAAILRRL
+Protein Length: 25
+
+Protein Sequence: MFRLSPMTVSMLWSVI
+Protein Length: 16
+
+Protein Sequence: MLKPNWRHGPIRVQMPWSAQDDVLLIRSP
+Protein Length: 29
+
+Protein Sequence: MPSGLVVAGP
+Protein Length: 10
+
+Protein Sequence: MRHS
+Protein Length: 4
+
+Protein Sequence: MNIKHTLCGVRIQRLLLSPL
+Protein Length: 20
+
+Protein Sequence: MGPVLKTYIDQQGLIWAALKPQYRIRR
+Protein Length: 27
+
+Protein Sequence: MRACLSKSRKADIPKSSHSWAIAQVS
+Protein Length: 26
+
+Protein Sequence: MTRPVSTPECTQSSPDSNGLAPS
+Protein Length: 23
+
+Protein Sequence: MFCLFHPIEWSAPG
+Protein Length: 14
+
+Protein Sequence: MLLLGGDQFCPAQRPNDSRGRNNPLVRSTSNHSRLI
+Protein Length: 36
+
+Protein Sequence: MGLNRS
+Protein Length: 6
+
+Protein Sequence: MSYTQ
+Protein Length: 5
+
+Protein Sequence: MSMNRNQLGRRIISAVANDVCRYLHKFREI
+Protein Length: 30
+
+Protein Sequence: MHPTCWLCPSSYAGVVDVID
+Protein Length: 20
+
+Protein Sequence: MGVRQITVVN
+Protein Length: 10
+
+Protein Sequence: METLPHFKRKSKHSKFG
+Protein Length: 17
+
+Protein Sequence: MSRDKLPSTYFLHLEPAHLKAPMLTYGGV
+Protein Length: 29
+
+Protein Sequence: MGISDSYLYSGQCLGETFLQLMGRVARDI
+Protein Length: 29
+
+Protein Sequence: MVYVRPMSVDCDVRGTTTHLPVRERFIPPMSNC
+Protein Length: 33
+
+Protein Sequence: MVRRCVHFIDEKTQLSSQELVRTRKTKVGN
+Protein Length: 30
+
+Protein Sequence: MAKLARYPPYIPSIHQG
+Protein Length: 17
+
+Protein Sequence: MGISVTLTTSTFTPAASVWLSRKLMWL
+Protein Length: 27
+
+Protein Sequence: MSDPKSVAITRLSYERVIQLG
+Protein Length: 21
+
+Protein Sequence: M
+Protein Length: 1
+
+Protein Sequence: MDKQCLLYTEIG
+Protein Length: 12
+
+Protein Sequence: MDLGMPKRSELGHLSFDRPFIFICQIPSCAS
+Protein Length: 31
+
+Protein Sequence: MC
+Protein Length: 2
+
+Protein Sequence: M
+Protein Length: 1
+
+Protein Sequence: MRIRVCGPRRFSPFILRTYARGDSWATLANVGRA
+Protein Length: 34
+
+Protein Sequence: M
+Protein Length: 1
+
+Protein Sequence: MPFLTGLLTADNRSYTARR
+Protein Length: 19
+
+Protein Sequence: MIIR
+Protein Length: 4
+
+Protein Sequence: MTSDSGENYTNRVITARR
+Protein Length: 18
+
